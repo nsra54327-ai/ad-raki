@@ -1,0 +1,6 @@
+{
+  "name": "استوديو حنين الإعلاني",
+  "description": "استوديو إعلاني متطور يعتمد على تقنيات الرؤية الحاسوبية والذكاء الاصطناعي لتحليل المنتجات وصناعة سيناريوهات إعلانية سينمائية احترافية بجودة هوليود.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
